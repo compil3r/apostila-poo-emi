@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apostila · POO</title>
+  <meta name="description" content="Apostila da disciplina de Programação Orientada a Objetos — IFRS Porto Alegre." />
+  <link rel="stylesheet" href="assets/tokens.css" />
+  <link rel="stylesheet" href="assets/app.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="topbar">
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir sumário" aria-expanded="false" aria-controls="sidebar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__name">POO</span>
+    </a>
+    <nav class="crumbs" aria-label="Trilha">
+      <a href="index.html">POO</a>
+      <span class="crumbs__sep" aria-hidden="true">/</span>
+      <span class="crumbs__here">Apostila</span>
+    </nav>
+    <div class="topbar__right">
+      <div class="progress" title="Progresso de leitura">
+        <span class="progress__label" id="progress-label">LEITURA 0%</span>
+        <div class="progress__track"><div class="progress__fill" id="progress-fill"></div></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Sumário da apostila">
+      <div class="sidebar__eyebrow">Nesta apostila</div>
+      <ul class="toc" id="toc"></ul>
+    </aside>
+
+    <main class="main" id="main">
+      <article class="reader">
+        <div class="lesson-head" id="lesson-head"></div>
+        <div id="lesson-body"></div>
+      </article>
+    </main>
+  </div>
+
+  <script src="assets/syntax.js"></script>
+  <script src="assets/viewer.js"></script>
+  <!-- conteúdo das apostilas (adicione novos arquivos aqui) -->
+  <script src="conteudo/abstracao.js"></script>
+  <script src="conteudo/classes-objetos.js"></script>
+  <script src="conteudo/encapsulamento.js"></script>
+  <script>window.POO.initViewer();</script>
+</body>
+</html>

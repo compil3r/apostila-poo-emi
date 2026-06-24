@@ -1,0 +1,128 @@
+/* ============================================================
+   TOKENS — Aulas em Construção (cópia self-contained)
+   Valores idênticos ao design system em ../../tokens/*.css.
+   Mantém o site-poo portátil/deployável sem depender da árvore
+   do design system. Ao atualizar o DS, sincronize este arquivo.
+   ============================================================ */
+
+/* --- Fontes --- */
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Figtree:wght@400;500;600;700;800;900&family=Fira+Code:wght@400;700&display=swap');
+
+:root {
+  /* ---------- COLORS ---------- */
+  --primary: #150f23;
+  --ink-deep: #1f1633;
+  --accent-lime: #c2ef4e;
+  --accent-pink: #fa7faa;
+  --accent-violet: #6a5fc1;
+  --accent-violet-deep: #422082;
+  --accent-violet-mid: #79628c;
+
+  --surface-canvas-dark: #1f1633;
+  --surface-night: #150f23;
+  --surface-canvas-light: #ffffff;
+  --surface-press-light: #f0f0f0;
+  --surface-press-stronger: #efefef;
+
+  --hairline-violet: #362d59;
+  --hairline-cool: #cfcfdb;
+  --hairline-cloud: #e5e7eb;
+
+  --on-primary: #ffffff;
+  --ink: #1f1633;
+  --on-dark-muted: rgba(255, 255, 255, 0.72);
+  --on-dark-faint: rgba(255, 255, 255, 0.18);
+
+  --text-body: var(--ink);
+  --text-on-dark: var(--on-primary);
+  --text-muted: var(--on-dark-muted);
+  --text-link: var(--accent-violet);
+  --surface-page: var(--surface-canvas-light);
+  --surface-dark: var(--surface-canvas-dark);
+  --surface-code: var(--surface-night);
+  --border-light: var(--hairline-cool);
+  --border-dark: var(--hairline-violet);
+  --highlight: var(--accent-lime);
+  --alert: var(--accent-pink);
+
+  --syntax-base: var(--on-primary);
+  --syntax-keyword: var(--accent-lime);
+  --syntax-string: var(--accent-pink);
+  --syntax-type: var(--accent-violet-mid);
+  --syntax-comment: var(--on-dark-muted);
+
+  /* ---------- TYPOGRAPHY ---------- */
+  --font-display: 'Figtree', 'Rubik', system-ui, sans-serif;
+  --font-sans: 'Rubik', -apple-system, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --font-mono: 'Fira Code', 'Monaco', 'Menlo', 'Consolas', monospace;
+
+  --display-hero-size: 88px;   --display-hero-weight: 800; --display-hero-lh: 1.2;
+  --display-large-size: 60px;  --display-large-weight: 700; --display-large-lh: 1.1;
+  --heading-xl-size: 30px;     --heading-xl-weight: 700; --heading-xl-lh: 1.2;
+  --heading-lg-size: 27px;     --heading-lg-weight: 700; --heading-lg-lh: 1.25;
+  --heading-md-size: 24px;     --heading-md-weight: 700; --heading-md-lh: 1.25;
+  --heading-sm-size: 20px;     --heading-sm-weight: 600; --heading-sm-lh: 1.25;
+  --body-lg-size: 16px;        --body-lg-weight: 400; --body-lg-lh: 2.0;
+  --body-strong-size: 16px;    --body-strong-weight: 600; --body-strong-lh: 1.5;
+  --body-md-size: 16px;        --body-md-weight: 500; --body-md-lh: 1.5;
+  --eyebrow-size: 15px;        --eyebrow-weight: 500; --eyebrow-lh: 1.4;
+  --button-cap-size: 14px;     --button-cap-weight: 700; --button-cap-lh: 1.14;
+  --caption-size: 14px;        --caption-weight: 400; --caption-lh: 1.43;
+  --micro-cap-size: 10px;      --micro-cap-weight: 600; --micro-cap-lh: 1.8;
+  --code-size: 16px;           --code-weight: 400; --code-lh: 1.5;
+  --code-strong-size: 16px;    --code-strong-weight: 700; --code-strong-lh: 1.5;
+
+  --type-display-hero: var(--display-hero-weight) var(--display-hero-size)/var(--display-hero-lh) var(--font-display);
+  --type-display-large: var(--display-large-weight) var(--display-large-size)/var(--display-large-lh) var(--font-display);
+  --type-heading-xl: var(--heading-xl-weight) var(--heading-xl-size)/var(--heading-xl-lh) var(--font-display);
+  --type-heading-lg: var(--heading-lg-weight) var(--heading-lg-size)/var(--heading-lg-lh) var(--font-display);
+  --type-heading-md: var(--heading-md-weight) var(--heading-md-size)/var(--heading-md-lh) var(--font-display);
+  --type-heading-sm: var(--heading-sm-weight) var(--heading-sm-size)/var(--heading-sm-lh) var(--font-display);
+  --type-body-lg: var(--body-lg-weight) var(--body-lg-size)/var(--body-lg-lh) var(--font-sans);
+  --type-body-strong: var(--body-strong-weight) var(--body-strong-size)/var(--body-strong-lh) var(--font-sans);
+  --type-body-md: var(--body-md-weight) var(--body-md-size)/var(--body-md-lh) var(--font-sans);
+  --type-eyebrow: var(--eyebrow-weight) var(--eyebrow-size)/var(--eyebrow-lh) var(--font-sans);
+  --type-button-cap: var(--button-cap-weight) var(--button-cap-size)/var(--button-cap-lh) var(--font-sans);
+  --type-caption: var(--caption-weight) var(--caption-size)/var(--caption-lh) var(--font-sans);
+  --type-micro-cap: var(--micro-cap-weight) var(--micro-cap-size)/var(--micro-cap-lh) var(--font-sans);
+  --type-code: var(--code-weight) var(--code-size)/var(--code-lh) var(--font-mono);
+  --type-code-strong: var(--code-strong-weight) var(--code-strong-size)/var(--code-strong-lh) var(--font-mono);
+
+  --tracking-eyebrow: 0.08em;
+  --tracking-cap: 0.06em;
+  --tracking-micro: 0.14em;
+
+  /* ---------- SPACING & RADII ---------- */
+  --space-xxs: 2px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-xxl: 32px;
+  --space-section: 96px;
+
+  --pad-card-large: 32px;
+  --pad-card-compact: 16px;
+  --gap-steps: 16px;
+  --gap-blocks: 24px;
+
+  --rounded-xs: 4px;
+  --rounded-md: 8px;
+  --rounded-lg: 10px;
+  --rounded-pill: 999px;
+
+  /* ---------- EFFECTS ---------- */
+  --shadow-0: none;
+  --shadow-1: rgba(0, 0, 0, 0.08) 0 2px 8px 0;
+  --shadow-2: rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.1) 0 4px 6px -4px;
+  --shadow-3: rgb(21, 15, 35) 0 0 8px 6px;
+  --shadow-4: rgba(0, 0, 0, 0.18) 0 0.5rem 1.5rem;
+
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --transition-fast: 120ms var(--ease-standard);
+  --transition-base: 180ms var(--ease-standard);
+
+  --texture-dot: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  --texture-dot-size: 22px 22px;
+}
